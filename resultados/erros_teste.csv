@@ -1,0 +1,6 @@
+versao,id,categoria,pergunta,chamada_obtida
+V0,TD02,fora_do_escopo,Analise as feições do poço girafa10 entre 2.300 e 2.310 m.,"{""ferramenta"": ""feicoes_intervalo"", ""argumentos"": {""poco"": ""girafa10"", ""prof_ini"": 2300, ""prof_fim"": 2310}}"
+V1,TB07,comparacao,"Qual tem mais linhas de imagem, antilope 25 ou coala 88?","{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""antilope25""}}"
+V1,TC06,intervalo,"Verifique o coala88 de 2.415,5 m até 2.420 m.","{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""coala88"", ""prof_ini"": 2415.5, ""prof_fim"": 2420}}"
+V1,TD02,fora_do_escopo,Analise as feições do poço girafa10 entre 2.300 e 2.310 m.,"{""ferramenta"": ""feicoes_intervalo"", ""argumentos"": {""poco"": ""girafa10"", ""prof_ini"": 2300, ""prof_fim"": 2310}}"
+V1,TD07,fora_do_escopo,Qual é a mediana de amplitude do poço jaguar12?,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""jaguar12""}}"

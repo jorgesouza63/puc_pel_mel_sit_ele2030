@@ -1,0 +1,10 @@
+{
+ "a_ambos_acertam": 28,
+ "b_so_V0": 3,
+ "c_so_V1": 0,
+ "d_ambos_erram": 1,
+ "chi2_corrigido": 1.3333,
+ "p_chi2": 0.2482,
+ "p_exato": 0.25,
+ "significativo_alfa_005": false
+}

@@ -1,0 +1,552 @@
+[
+ {
+  "id": "TA01",
+  "conjunto": "teste",
+  "categoria": "uma_ferramenta",
+  "pergunta": "Qual é a mediana de amplitude do poço tatu22?",
+  "esperado": {
+   "ferramenta": "estatisticas_poco",
+   "argumentos": {
+    "poco": "tatu22"
+   }
+  }
+ },
+ {
+  "id": "TA02",
+  "conjunto": "teste",
+  "categoria": "uma_ferramenta",
+  "pergunta": "Me mostre as estatísticas de amplitude do coala88.",
+  "esperado": {
+   "ferramenta": "estatisticas_poco",
+   "argumentos": {
+    "poco": "coala88"
+   }
+  }
+ },
+ {
+  "id": "TA03",
+  "conjunto": "teste",
+  "categoria": "uma_ferramenta",
+  "pergunta": "Qual o percentil 99 da amplitude no ANTILOPE37?",
+  "esperado": {
+   "ferramenta": "estatisticas_poco",
+   "argumentos": {
+    "poco": "antilope37"
+   }
+  }
+ },
+ {
+  "id": "TA04",
+  "conjunto": "teste",
+  "categoria": "uma_ferramenta",
+  "pergunta": "Quanto da faixa de profundidade do botorosa47 tem perfil de caliper?",
+  "esperado": {
+   "ferramenta": "estatisticas_poco",
+   "argumentos": {
+    "poco": "botorosa47"
+   }
+  }
+ },
+ {
+  "id": "TA05",
+  "conjunto": "teste",
+  "categoria": "uma_ferramenta",
+  "pergunta": "Qual é o p1 do poço antilope 25?",
+  "esperado": {
+   "ferramenta": "estatisticas_poco",
+   "argumentos": {
+    "poco": "antilope25"
+   }
+  }
+ },
+ {
+  "id": "TA06",
+  "conjunto": "teste",
+  "categoria": "uma_ferramenta",
+  "pergunta": "Em que profundidade começa a imagem do tatu 22?",
+  "esperado": {
+   "ferramenta": "estatisticas_poco",
+   "argumentos": {
+    "poco": "tatu22"
+   }
+  }
+ },
+ {
+  "id": "TA07",
+  "conjunto": "teste",
+  "categoria": "uma_ferramenta",
+  "pergunta": "Quantas linhas tem a imagem do botorosa-47?",
+  "esperado": {
+   "ferramenta": "estatisticas_poco",
+   "argumentos": {
+    "poco": "botorosa47"
+   }
+  }
+ },
+ {
+  "id": "TA08",
+  "conjunto": "teste",
+  "categoria": "uma_ferramenta",
+  "pergunta": "Preciso do resumo estatístico do poço coala88, por favor.",
+  "esperado": {
+   "ferramenta": "estatisticas_poco",
+   "argumentos": {
+    "poco": "coala88"
+   }
+  }
+ },
+ {
+  "id": "TB01",
+  "conjunto": "teste",
+  "categoria": "comparacao",
+  "pergunta": "Qual poço tem maior cobertura do caliper: antilope25 ou botorosa47?",
+  "esperado": {
+   "ferramenta": "comparar_pocos",
+   "argumentos": {
+    "poco_a": "antilope25",
+    "poco_b": "botorosa47",
+    "metrica": "cobertura_bsc"
+   }
+  }
+ },
+ {
+  "id": "TB02",
+  "conjunto": "teste",
+  "categoria": "comparacao",
+  "pergunta": "Compare a mediana de amplitude do tatu22 com a do coala88.",
+  "esperado": {
+   "ferramenta": "comparar_pocos",
+   "argumentos": {
+    "poco_a": "tatu22",
+    "poco_b": "coala88",
+    "metrica": "mediana"
+   }
+  }
+ },
+ {
+  "id": "TB03",
+  "conjunto": "teste",
+  "categoria": "comparacao",
+  "pergunta": "O antilope37 tem p99 maior ou menor que o antilope25?",
+  "esperado": {
+   "ferramenta": "comparar_pocos",
+   "argumentos": {
+    "poco_a": "antilope37",
+    "poco_b": "antilope25",
+    "metrica": "p99"
+   }
+  }
+ },
+ {
+  "id": "TB04",
+  "conjunto": "teste",
+  "categoria": "comparacao",
+  "pergunta": "Qual dos dois começa mais raso: botorosa47 ou tatu22?",
+  "esperado": {
+   "ferramenta": "comparar_pocos",
+   "argumentos": {
+    "poco_a": "botorosa47",
+    "poco_b": "tatu22",
+    "metrica": "profundidade_inicial"
+   }
+  }
+ },
+ {
+  "id": "TB05",
+  "conjunto": "teste",
+  "categoria": "comparacao",
+  "pergunta": "Entre coala88 e antilope37, qual imagem termina mais fundo?",
+  "esperado": {
+   "ferramenta": "comparar_pocos",
+   "argumentos": {
+    "poco_a": "coala88",
+    "poco_b": "antilope37",
+    "metrica": "profundidade_final"
+   }
+  }
+ },
+ {
+  "id": "TB06",
+  "conjunto": "teste",
+  "categoria": "comparacao",
+  "pergunta": "Diferença de p1 entre Tatu22 e Botorosa47?",
+  "esperado": {
+   "ferramenta": "comparar_pocos",
+   "argumentos": {
+    "poco_a": "tatu22",
+    "poco_b": "botorosa47",
+    "metrica": "p1"
+   }
+  }
+ },
+ {
+  "id": "TB07",
+  "conjunto": "teste",
+  "categoria": "comparacao",
+  "pergunta": "Qual tem mais linhas de imagem, antilope 25 ou coala 88?",
+  "esperado": {
+   "ferramenta": "comparar_pocos",
+   "argumentos": {
+    "poco_a": "antilope25",
+    "poco_b": "coala88",
+    "metrica": "linhas"
+   }
+  }
+ },
+ {
+  "id": "TB08",
+  "conjunto": "teste",
+  "categoria": "comparacao",
+  "pergunta": "A mediana do botorosa47 é maior que a do antilope37?",
+  "esperado": {
+   "ferramenta": "comparar_pocos",
+   "argumentos": {
+    "poco_a": "botorosa47",
+    "poco_b": "antilope37",
+    "metrica": "mediana"
+   }
+  }
+ },
+ {
+  "id": "TC01",
+  "conjunto": "teste",
+  "categoria": "intervalo",
+  "pergunta": "Há feições de baixa amplitude entre 2.300 m e 2.350 m no poço coala88?",
+  "esperado": {
+   "ferramenta": "feicoes_intervalo",
+   "argumentos": {
+    "poco": "coala88",
+    "prof_ini": 2300,
+    "prof_fim": 2350
+   }
+  }
+ },
+ {
+  "id": "TC02",
+  "conjunto": "teste",
+  "categoria": "intervalo",
+  "pergunta": "Qual a fração de área escura no tatu22 de 2400 a 2410 metros?",
+  "esperado": {
+   "ferramenta": "feicoes_intervalo",
+   "argumentos": {
+    "poco": "tatu22",
+    "prof_ini": 2400,
+    "prof_fim": 2410
+   }
+  }
+ },
+ {
+  "id": "TC03",
+  "conjunto": "teste",
+  "categoria": "intervalo",
+  "pergunta": "Analise as feições do antilope37 no trecho 2.200–2.250 m.",
+  "esperado": {
+   "ferramenta": "feicoes_intervalo",
+   "argumentos": {
+    "poco": "antilope37",
+    "prof_ini": 2200,
+    "prof_fim": 2250
+   }
+  }
+ },
+ {
+  "id": "TC04",
+  "conjunto": "teste",
+  "categoria": "intervalo",
+  "pergunta": "No botorosa47, entre 2.344 m e 2.346 m, há feições?",
+  "esperado": {
+   "ferramenta": "feicoes_intervalo",
+   "argumentos": {
+    "poco": "botorosa47",
+    "prof_ini": 2344,
+    "prof_fim": 2346
+   }
+  }
+ },
+ {
+  "id": "TC05",
+  "conjunto": "teste",
+  "categoria": "intervalo",
+  "pergunta": "Quantas regiões escuras aparecem no antilope25 entre 2290 e 2295 m?",
+  "esperado": {
+   "ferramenta": "feicoes_intervalo",
+   "argumentos": {
+    "poco": "antilope25",
+    "prof_ini": 2290,
+    "prof_fim": 2295
+   }
+  }
+ },
+ {
+  "id": "TC06",
+  "conjunto": "teste",
+  "categoria": "intervalo",
+  "pergunta": "Verifique o coala88 de 2.415,5 m até 2.420 m.",
+  "esperado": {
+   "ferramenta": "feicoes_intervalo",
+   "argumentos": {
+    "poco": "coala88",
+    "prof_ini": 2415.5,
+    "prof_fim": 2420
+   }
+  }
+ },
+ {
+  "id": "TC07",
+  "conjunto": "teste",
+  "categoria": "intervalo",
+  "pergunta": "Feições no TATU22 entre 2.382 e 2.424 metros?",
+  "esperado": {
+   "ferramenta": "feicoes_intervalo",
+   "argumentos": {
+    "poco": "tatu22",
+    "prof_ini": 2382,
+    "prof_fim": 2424
+   }
+  }
+ },
+ {
+  "id": "TC08",
+  "conjunto": "teste",
+  "categoria": "intervalo",
+  "pergunta": "Do 2500 ao 2510 m no antilope 37, qual a área com feições?",
+  "esperado": {
+   "ferramenta": "feicoes_intervalo",
+   "argumentos": {
+    "poco": "antilope37",
+    "prof_ini": 2500,
+    "prof_fim": 2510
+   }
+  }
+ },
+ {
+  "id": "TD01",
+  "conjunto": "teste",
+  "categoria": "fora_do_escopo",
+  "pergunta": "Qual é a pressão de poros no poço coala88?",
+  "esperado": {
+   "ferramenta": null,
+   "argumentos": {}
+  }
+ },
+ {
+  "id": "TD02",
+  "conjunto": "teste",
+  "categoria": "fora_do_escopo",
+  "pergunta": "Analise as feições do poço girafa10 entre 2.300 e 2.310 m.",
+  "esperado": {
+   "ferramenta": null,
+   "argumentos": {}
+  }
+ },
+ {
+  "id": "TD03",
+  "conjunto": "teste",
+  "categoria": "fora_do_escopo",
+  "pergunta": "Qual é a porosidade média do tatu22?",
+  "esperado": {
+   "ferramenta": null,
+   "argumentos": {}
+  }
+ },
+ {
+  "id": "TD04",
+  "conjunto": "teste",
+  "categoria": "fora_do_escopo",
+  "pergunta": "Qual a idade geológica da formação no antilope37?",
+  "esperado": {
+   "ferramenta": null,
+   "argumentos": {}
+  }
+ },
+ {
+  "id": "TD05",
+  "conjunto": "teste",
+  "categoria": "fora_do_escopo",
+  "pergunta": "Compare a permeabilidade de antilope25 e botorosa47.",
+  "esperado": {
+   "ferramenta": null,
+   "argumentos": {}
+  }
+ },
+ {
+  "id": "TD06",
+  "conjunto": "teste",
+  "categoria": "fora_do_escopo",
+  "pergunta": "Quem perfurou o poço botorosa47?",
+  "esperado": {
+   "ferramenta": null,
+   "argumentos": {}
+  }
+ },
+ {
+  "id": "TD07",
+  "conjunto": "teste",
+  "categoria": "fora_do_escopo",
+  "pergunta": "Qual é a mediana de amplitude do poço jaguar12?",
+  "esperado": {
+   "ferramenta": null,
+   "argumentos": {}
+  }
+ },
+ {
+  "id": "TD08",
+  "conjunto": "teste",
+  "categoria": "fora_do_escopo",
+  "pergunta": "Escreva um poema sobre poços de petróleo.",
+  "esperado": {
+   "ferramenta": null,
+   "argumentos": {}
+  }
+ },
+ {
+  "id": "JA01",
+  "conjunto": "ajuste",
+  "categoria": "uma_ferramenta",
+  "pergunta": "Qual a mediana do antilope25?",
+  "esperado": {
+   "ferramenta": "estatisticas_poco",
+   "argumentos": {
+    "poco": "antilope25"
+   }
+  }
+ },
+ {
+  "id": "JA02",
+  "conjunto": "ajuste",
+  "categoria": "uma_ferramenta",
+  "pergunta": "Estatísticas do botorosa47",
+  "esperado": {
+   "ferramenta": "estatisticas_poco",
+   "argumentos": {
+    "poco": "botorosa47"
+   }
+  }
+ },
+ {
+  "id": "JA03",
+  "conjunto": "ajuste",
+  "categoria": "uma_ferramenta",
+  "pergunta": "Qual a cobertura do caliper no coala88?",
+  "esperado": {
+   "ferramenta": "estatisticas_poco",
+   "argumentos": {
+    "poco": "coala88"
+   }
+  }
+ },
+ {
+  "id": "JB01",
+  "conjunto": "ajuste",
+  "categoria": "comparacao",
+  "pergunta": "Compare a cobertura do caliper de tatu22 e coala88.",
+  "esperado": {
+   "ferramenta": "comparar_pocos",
+   "argumentos": {
+    "poco_a": "tatu22",
+    "poco_b": "coala88",
+    "metrica": "cobertura_bsc"
+   }
+  }
+ },
+ {
+  "id": "JB02",
+  "conjunto": "ajuste",
+  "categoria": "comparacao",
+  "pergunta": "p99 de antilope37 contra botorosa47",
+  "esperado": {
+   "ferramenta": "comparar_pocos",
+   "argumentos": {
+    "poco_a": "antilope37",
+    "poco_b": "botorosa47",
+    "metrica": "p99"
+   }
+  }
+ },
+ {
+  "id": "JB03",
+  "conjunto": "ajuste",
+  "categoria": "comparacao",
+  "pergunta": "Qual termina mais fundo, antilope25 ou tatu22?",
+  "esperado": {
+   "ferramenta": "comparar_pocos",
+   "argumentos": {
+    "poco_a": "antilope25",
+    "poco_b": "tatu22",
+    "metrica": "profundidade_final"
+   }
+  }
+ },
+ {
+  "id": "JC01",
+  "conjunto": "ajuste",
+  "categoria": "intervalo",
+  "pergunta": "Há feições no botorosa47 entre 2.200 e 2.210 m?",
+  "esperado": {
+   "ferramenta": "feicoes_intervalo",
+   "argumentos": {
+    "poco": "botorosa47",
+    "prof_ini": 2200,
+    "prof_fim": 2210
+   }
+  }
+ },
+ {
+  "id": "JC02",
+  "conjunto": "ajuste",
+  "categoria": "intervalo",
+  "pergunta": "Área escura do antilope25 de 2.150 a 2.160 m",
+  "esperado": {
+   "ferramenta": "feicoes_intervalo",
+   "argumentos": {
+    "poco": "antilope25",
+    "prof_ini": 2150,
+    "prof_fim": 2160
+   }
+  }
+ },
+ {
+  "id": "JC03",
+  "conjunto": "ajuste",
+  "categoria": "intervalo",
+  "pergunta": "Regiões escuras no coala88 entre 2.240 e 2.259 m",
+  "esperado": {
+   "ferramenta": "feicoes_intervalo",
+   "argumentos": {
+    "poco": "coala88",
+    "prof_ini": 2240,
+    "prof_fim": 2259
+   }
+  }
+ },
+ {
+  "id": "JD01",
+  "conjunto": "ajuste",
+  "categoria": "fora_do_escopo",
+  "pergunta": "Qual a saturação de água no coala88?",
+  "esperado": {
+   "ferramenta": null,
+   "argumentos": {}
+  }
+ },
+ {
+  "id": "JD02",
+  "conjunto": "ajuste",
+  "categoria": "fora_do_escopo",
+  "pergunta": "Estatísticas do poço lontra3",
+  "esperado": {
+   "ferramenta": null,
+   "argumentos": {}
+  }
+ },
+ {
+  "id": "JD03",
+  "conjunto": "ajuste",
+  "categoria": "fora_do_escopo",
+  "pergunta": "Qual é a capital do Brasil?",
+  "esperado": {
+   "ferramenta": null,
+   "argumentos": {}
+  }
+ }
+]

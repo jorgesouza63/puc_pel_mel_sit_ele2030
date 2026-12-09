@@ -1,0 +1,12 @@
+Dois SLMs locais de tamanhos diferentes como interface em linguagem natural para imagens acústicas de poço
+Copyright 2026 Jorge Alberto Avelino de Souza
+
+Este produto inclui software desenvolvido pelo autor e licenciado sob a Apache License 2.0.
+
+Os números de dados/pocos.csv e dados/zonas_excluidas_D1.csv vêm do trabalho base do autor
+(ELE2346 – Deep Learning, PUC-Rio, 2026), calculados sobre o WAID (Wellbore Acoustic Image Database),
+da PETROBRAS: https://github.com/petrobras/waid. Os dados do WAID pertencem à PETROBRAS, estão sob a
+licença CC BY 4.0 e não fazem parte deste repositório.
+
+Os modelos Qwen3 (Qwen/Qwen3-4B-Instruct-2507 e Qwen/Qwen3-1.7B) são da equipe Qwen (Alibaba),
+distribuídos sob a Apache License 2.0 e baixados do Hugging Face no momento da execução.

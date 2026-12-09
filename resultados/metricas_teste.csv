@@ -1,0 +1,3 @@
+versao,n,json_valido,json_valido_ic95,ferramenta_correta,ferramenta_correta_ic95,argumentos_corretos,argumentos_corretos_ic95,latencia_media_s,memoria_pico_gb
+V0,32,1.0,0.893–1.000,0.9688,0.843–0.994,0.9688,0.843–0.994,4.024,8.2
+V1,32,1.0,0.893–1.000,0.875,0.719–0.950,0.875,0.719–0.950,2.642,3.55

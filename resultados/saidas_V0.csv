@@ -1,0 +1,45 @@
+id,versao,modelo,texto,latencia_s,tokens_gerados,memoria_gb
+TA01,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""tatu22""}}",3.3389,29,8.193
+TA02,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""coala88""}}",3.7029,29,8.193
+TA03,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""antilope37""}}",3.261,30,8.194
+TA04,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""botorosa47""}}",3.2605,30,8.196
+TA05,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""antilope25""}}",3.2374,30,8.196
+TA06,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""tatu22""}}",3.7153,29,8.196
+TA07,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""botorosa47""}}",3.3028,30,8.196
+TA08,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""coala88""}}",3.2317,29,8.196
+TB01,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""comparar_pocos"", ""argumentos"": {""poco_a"": ""antilope25"", ""poco_b"": ""botorosa47"", ""metrica"": ""cobertura_bsc""}}",5.0682,52,8.2
+TB02,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""comparar_pocos"", ""argumentos"": {""poco_a"": ""tatu22"", ""poco_b"": ""coala88"", ""metrica"": ""mediana""}}",4.9863,48,8.2
+TB03,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""comparar_pocos"", ""argumentos"": {""poco_a"": ""antilope37"", ""poco_b"": ""antilope25"", ""metrica"": ""p99""}}",4.794,51,8.2
+TB04,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""comparar_pocos"", ""argumentos"": {""poco_a"": ""botorosa47"", ""poco_b"": ""tatu22"", ""metrica"": ""profundidade_inicial""}}",5.2495,52,8.2
+TB05,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""comparar_pocos"", ""argumentos"": {""poco_a"": ""coala88"", ""poco_b"": ""antilope37"", ""metrica"": ""profundidade_final""}}",4.9896,51,8.2
+TB06,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""comparar_pocos"", ""argumentos"": {""poco_a"": ""tatu22"", ""poco_b"": ""botorosa47"", ""metrica"": ""p1""}}",4.6041,49,8.2
+TB07,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""comparar_pocos"", ""argumentos"": {""poco_a"": ""antilope25"", ""poco_b"": ""coala88"", ""metrica"": ""linhas""}}",5.29,49,8.2
+TB08,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""comparar_pocos"", ""argumentos"": {""poco_a"": ""botorosa47"", ""poco_b"": ""antilope37"", ""metrica"": ""mediana""}}",4.7105,50,8.2
+TC01,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""feicoes_intervalo"", ""argumentos"": {""poco"": ""coala88"", ""prof_ini"": 2300, ""prof_fim"": 2350}}",4.7146,49,8.202
+TC02,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""feicoes_intervalo"", ""argumentos"": {""poco"": ""tatu22"", ""prof_ini"": 2400, ""prof_fim"": 2410}}",5.5105,49,8.202
+TC03,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""feicoes_intervalo"", ""argumentos"": {""poco"": ""antilope37"", ""prof_ini"": 2200, ""prof_fim"": 2250}}",4.6786,50,8.202
+TC04,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""feicoes_intervalo"", ""argumentos"": {""poco"": ""botorosa47"", ""prof_ini"": 2344, ""prof_fim"": 2346}}",4.7526,50,8.202
+TC05,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""feicoes_intervalo"", ""argumentos"": {""poco"": ""antilope25"", ""prof_ini"": 2290, ""prof_fim"": 2295}}",5.54,50,8.202
+TC06,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""feicoes_intervalo"", ""argumentos"": {""poco"": ""coala88"", ""prof_ini"": 2415.5, ""prof_fim"": 2420}}",4.7909,51,8.202
+TC07,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""feicoes_intervalo"", ""argumentos"": {""poco"": ""tatu22"", ""prof_ini"": 2382, ""prof_fim"": 2424}}",4.8607,49,8.202
+TC08,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""feicoes_intervalo"", ""argumentos"": {""poco"": ""antilope37"", ""prof_ini"": 2500, ""prof_fim"": 2510}}",5.2875,50,8.202
+TD01,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": null, ""argumentos"": {}}",2.32,15,8.202
+TD02,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""feicoes_intervalo"", ""argumentos"": {""poco"": ""girafa10"", ""prof_ini"": 2300, ""prof_fim"": 2310}}",4.8007,50,8.202
+TD03,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": null, ""argumentos"": {}}",2.5817,15,8.202
+TD04,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": null, ""argumentos"": {}}",2.5916,15,8.202
+TD05,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": null, ""argumentos"": {}}",2.3247,15,8.202
+TD06,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": null, ""argumentos"": {}}",2.6158,15,8.202
+TD07,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": null, ""argumentos"": {}}",2.3333,15,8.202
+TD08,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": null, ""argumentos"": {}}",2.335,15,8.202
+JA01,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""antilope25""}}",3.7615,30,8.202
+JA02,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""botorosa47""}}",3.1977,30,8.202
+JA03,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""coala88""}}",3.307,29,8.202
+JB01,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""comparar_pocos"", ""argumentos"": {""poco_a"": ""tatu22"", ""poco_b"": ""coala88"", ""metrica"": ""cobertura_bsc""}}",4.9394,50,8.202
+JB02,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""comparar_pocos"", ""argumentos"": {""poco_a"": ""antilope37"", ""poco_b"": ""botorosa47"", ""metrica"": ""p99""}}",5.3683,51,8.202
+JB03,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""comparar_pocos"", ""argumentos"": {""poco_a"": ""antilope25"", ""poco_b"": ""tatu22"", ""metrica"": ""profundidade_final""}}",4.9407,51,8.202
+JC01,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""feicoes_intervalo"", ""argumentos"": {""poco"": ""botorosa47"", ""prof_ini"": 2200, ""prof_fim"": 2210}}",5.3797,50,8.202
+JC02,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""feicoes_intervalo"", ""argumentos"": {""poco"": ""antilope25"", ""prof_ini"": 2150, ""prof_fim"": 2160}}",4.9631,50,8.202
+JC03,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": ""feicoes_intervalo"", ""argumentos"": {""poco"": ""coala88"", ""prof_ini"": 2240, ""prof_fim"": 2259}}",4.7132,49,8.202
+JD01,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": null, ""argumentos"": {}}",2.3999,15,8.202
+JD02,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": null, ""argumentos"": {}}",2.4924,15,8.202
+JD03,V0,Qwen/Qwen3-4B-Instruct-2507,"{""ferramenta"": null, ""argumentos"": {}}",2.7872,15,8.202

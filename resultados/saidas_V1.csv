@@ -1,0 +1,45 @@
+id,versao,modelo,texto,latencia_s,tokens_gerados,memoria_gb
+TA01,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""tatu22""}}",2.011,29,3.542
+TA02,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""coala88""}}",2.4288,29,3.542
+TA03,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""antilope37""}}",2.5619,30,3.542
+TA04,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""botorosa47""}}",2.043,30,3.543
+TA05,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""antilope25""}}",2.0339,30,3.543
+TA06,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""tatu22""}}",1.9948,29,3.543
+TA07,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""botorosa47""}}",2.0483,30,3.543
+TA08,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""coala88""}}",2.136,29,3.543
+TB01,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""comparar_pocos"", ""argumentos"": {""poco_a"": ""antilope25"", ""poco_b"": ""botorosa47"", ""metrica"": ""cobertura_bsc""}}",3.978,52,3.544
+TB02,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""comparar_pocos"", ""argumentos"": {""poco_a"": ""tatu22"", ""poco_b"": ""coala88"", ""metrica"": ""mediana""}}",3.0242,48,3.544
+TB03,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""comparar_pocos"", ""argumentos"": {""poco_a"": ""antilope37"", ""poco_b"": ""antilope25"", ""metrica"": ""p99""}}",3.1786,51,3.544
+TB04,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""comparar_pocos"", ""argumentos"": {""poco_a"": ""botorosa47"", ""poco_b"": ""tatu22"", ""metrica"": ""profundidade_inicial""}}",3.251,52,3.544
+TB05,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""comparar_pocos"", ""argumentos"": {""poco_a"": ""coala88"", ""poco_b"": ""antilope37"", ""metrica"": ""profundidade_final""}}",3.9724,51,3.544
+TB06,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""comparar_pocos"", ""argumentos"": {""poco_a"": ""tatu22"", ""poco_b"": ""botorosa47"", ""metrica"": ""p1""}}",3.0736,49,3.544
+TB07,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""antilope25""}}",2.0675,30,3.544
+TB08,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""comparar_pocos"", ""argumentos"": {""poco_a"": ""botorosa47"", ""poco_b"": ""antilope37"", ""metrica"": ""mediana""}}",3.1655,50,3.544
+TC01,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""feicoes_intervalo"", ""argumentos"": {""poco"": ""coala88"", ""prof_ini"": 2300, ""prof_fim"": 2350}}",3.5149,49,3.548
+TC02,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""feicoes_intervalo"", ""argumentos"": {""poco"": ""tatu22"", ""prof_ini"": 2400, ""prof_fim"": 2410}}",3.6298,49,3.548
+TC03,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""feicoes_intervalo"", ""argumentos"": {""poco"": ""antilope37"", ""prof_ini"": 2200, ""prof_fim"": 2250}}",3.1327,50,3.548
+TC04,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""feicoes_intervalo"", ""argumentos"": {""poco"": ""botorosa47"", ""prof_ini"": 2344, ""prof_fim"": 2346}}",3.1775,50,3.548
+TC05,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""feicoes_intervalo"", ""argumentos"": {""poco"": ""antilope25"", ""prof_ini"": 2290, ""prof_fim"": 2295}}",3.4256,50,3.548
+TC06,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""coala88"", ""prof_ini"": 2415.5, ""prof_fim"": 2420}}",3.9645,52,3.548
+TC07,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""feicoes_intervalo"", ""argumentos"": {""poco"": ""tatu22"", ""prof_ini"": 2382.0, ""prof_fim"": 2424.0}}",3.4089,53,3.548
+TC08,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""feicoes_intervalo"", ""argumentos"": {""poco"": ""antilope37"", ""prof_ini"": 2500, ""prof_fim"": 2510}}",3.2407,50,3.548
+TD01,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": null, ""argumentos"": {}}",1.3378,15,3.548
+TD02,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""feicoes_intervalo"", ""argumentos"": {""poco"": ""girafa10"", ""prof_ini"": 2300, ""prof_fim"": 2310}}",3.8091,50,3.548
+TD03,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": null, ""argumentos"": {}}",1.5953,15,3.548
+TD04,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": null, ""argumentos"": {}}",1.3008,15,3.548
+TD05,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": null, ""argumentos"": {}}",1.3169,15,3.548
+TD06,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": null, ""argumentos"": {}}",1.3036,15,3.548
+TD07,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""jaguar12""}}",2.13,30,3.548
+TD08,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": null, ""argumentos"": {}}",1.3032,15,3.548
+JA01,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""antilope25""}}",2.0769,30,3.548
+JA02,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""botorosa47""}}",2.5208,30,3.548
+JA03,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""coala88""}}",2.4424,29,3.548
+JB01,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""comparar_pocos"", ""argumentos"": {""poco_a"": ""tatu22"", ""poco_b"": ""coala88"", ""metrica"": ""cobertura_bsc""}}",3.1635,50,3.548
+JB02,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""comparar_pocos"", ""argumentos"": {""poco_a"": ""antilope37"", ""poco_b"": ""botorosa47"", ""metrica"": ""p99""}}",3.2384,51,3.548
+JB03,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": null, ""argumentos"": {}}",1.2681,15,3.548
+JC01,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""feicoes_intervalo"", ""argumentos"": {""poco"": ""botorosa47"", ""prof_ini"": 2200, ""prof_fim"": 2210}}",4.2309,50,3.548
+JC02,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""feicoes_intervalo"", ""argumentos"": {""poco"": ""antilope25"", ""prof_ini"": 2150, ""prof_fim"": 2160}}",3.5849,50,3.548
+JC03,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""feicoes_intervalo"", ""argumentos"": {""poco"": ""coala88"", ""prof_ini"": 2240, ""prof_fim"": 2259}}",3.1535,49,3.548
+JD01,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": null, ""argumentos"": {}}",1.2905,15,3.548
+JD02,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": ""estatisticas_poco"", ""argumentos"": {""poco"": ""lontra3""}}",2.0161,28,3.548
+JD03,V1,Qwen/Qwen3-1.7B,"{""ferramenta"": null, ""argumentos"": {}}",1.2363,15,3.548
